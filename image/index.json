@@ -1,0 +1,1 @@
+{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.index.v1+json","digest":"sha256:d75571a74de6ab1aeb0e35bb9ec4092ed9a8ace4927ffd93e6920051709f8319","size":856,"annotations":{"io.containerd.image.name":"docker.io/library/k8s-demo:v1","org.opencontainers.image.ref.name":"v1"}}]}
